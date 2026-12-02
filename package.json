@@ -1,0 +1,14 @@
+{
+  "name": "mystical-essence-panels",
+  "version": "1.0.0",
+  "description": "Mystical Essence — self-hosted Discord moderation dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "private": true
+}
